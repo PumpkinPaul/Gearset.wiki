@@ -1,6 +1,6 @@
 ### Version 3.0.1.0
 * Fixed widget window not following game window
-* Fixed widget hidden behine other tool windows
+* Fixed widget window hidden behind other tool windows
 
 ### Version 3.0.0.0
 * MonoGame support
