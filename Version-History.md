@@ -1,3 +1,6 @@
+### Version 3.0.3.0
+* Renamed Gearset assembly for Windows.XNA
+
 ### Version 3.0.2.0
 * Upgraded to EmptyKeysUI 1.8
 * Added a WindowsGL Gearset and sample game
