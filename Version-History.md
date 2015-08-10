@@ -1,3 +1,7 @@
+### Version 3.0.2.0
+* Upgraded to EmptyKeysUI 1.8
+* Added a WindowsGL Gearset and sample game
+
 ### Version 3.0.1.0
 * Fixed widget window not following game window
 * Fixed widget window hidden behind other tool windows
