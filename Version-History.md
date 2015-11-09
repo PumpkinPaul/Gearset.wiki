@@ -1,3 +1,11 @@
+### Version 3.0.4.0
+* Updated to EmptyKeys 1.10
+* Added Cylinder drawing (courtesy of Bartwe)
+* Fixed incorrect bounds tests for line and box drawing
+* Updated samples to show sphere and box drawing
+* Removed Gearset compilation symbols for Release builds
+* Nuget packages for version 3.0.4
+
 ### Version 3.0.3.0
 * Renamed Gearset assembly for Windows.XNA
 
