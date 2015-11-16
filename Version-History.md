@@ -1,5 +1,5 @@
 ### Version 3.0.5.0
-* Added a new Managed Memory Monitor gear
+* Added a new Managed Memory Monitor gear / no UI mode
 * Reduce some garbage / allocations
 * Nuget packages for version 3.0.5
 
