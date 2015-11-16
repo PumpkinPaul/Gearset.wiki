@@ -1,3 +1,8 @@
+### Version 3.0.5.0
+* Added a new Managed Memory Monitor gear
+* Reduce some garbage / allocations
+* Nuget packages for version 3.0.5
+
 ### Version 3.0.4.0
 * Updated to EmptyKeys 1.10
 * Added Cylinder drawing (courtesy of Bartwe)
