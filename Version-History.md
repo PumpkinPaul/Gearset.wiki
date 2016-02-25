@@ -1,3 +1,7 @@
+### Version 3.0.6.0
+* Added a new Command Console gear
+* Various bug fixes
+
 ### Version 3.0.5.0
 * Added a new Managed Memory Monitor gear / no UI mode
 * Reduce some garbage / allocations
