@@ -1,3 +1,7 @@
+### Version 3.0.7.0
+* Added support for FNA
+* Fixed opacity slider for Command Console window on EmptyKeys UI
+
 ### Version 3.0.6.0
 * Added a new Command Console gear
 * Various bug fixes
